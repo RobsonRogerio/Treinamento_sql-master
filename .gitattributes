@@ -1,0 +1,35 @@
+# ==============================
+# PADRONIZAÇÃO GERAL
+# ==============================
+# Força o Git a normalizar fins de linha para LF internamente
+* text eol=lf
+
+# ==============================
+# ARQUIVOS ESPECÍFICOS
+# ==============================
+
+# Docker e Compose
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Scripts SQL
+*.sql text eol=lf
+
+# Scripts Python
+*.py text eol=lf
+
+# Markdown, README, etc.
+*.md text eol=lf
+
+# Shell scripts (WSL, Linux)
+*.sh text eol=lf
+
+# PowerShell scripts (Windows)
+*.ps1 text eol=crlf
+
+# ==============================
+# ENCODING
+# ==============================
+# Define que todos os arquivos de texto devem usar UTF-8
+* text working-tree-encoding=UTF-8

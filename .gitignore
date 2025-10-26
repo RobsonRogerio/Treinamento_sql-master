@@ -1,0 +1,56 @@
+# ==========================
+# GERAL
+# ==========================
+# Ignora arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Ignora diretórios comuns de IDEs/editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Ignora ambientes virtuais do Python
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================
+# DOCKER / COMPOSE
+# ==========================
+# Dados persistentes dos containers
+ambiente/data/
+ambiente/pgadmin_data/
+
+# Logs gerados pelos containers
+*.log
+
+# Imagens temporárias e cache
+**/.docker/
+**/docker-volume/
+**/tmp/
+
+# ==========================
+# CSVs e arquivos do curso
+# ==========================
+arquivo_csv/
+*.csv
+
+# ==========================
+# BACKUPS e arquivos auxiliares
+# ==========================
+*.bak
+*.old
+*.zip
+*.tar
+*.gz
+
+# ==========================
+# SISTEMAS / WINDOWS
+# ==========================
+ehthumbs.db
+desktop.ini
