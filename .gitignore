@@ -48,6 +48,7 @@ arquivo_csv/
 *.zip
 *.tar
 *.gz
+*.jar
 
 # ==========================
 # SISTEMAS / WINDOWS
